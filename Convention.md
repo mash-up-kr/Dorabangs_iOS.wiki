@@ -6,7 +6,7 @@
 - hotfix
 - infra
 
-main ─┬─ develop ─┬─ feature
+main ─┬─ develop ─┬─ featureㅤ
       └─ hotfix   └─ infra
 
 ## 브랜치 네이밍
